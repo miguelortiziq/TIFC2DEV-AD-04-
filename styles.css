@@ -1,0 +1,25 @@
+a:hover {
+    color: red;
+}
+
+button:active {
+    background-color: orange;
+}
+
+input:checked+label {
+    color: green;
+}
+
+h1:hover {
+    cursor: pointer;
+    font-size: 50px;
+    color: cadetblue;
+}
+
+
+img {
+    display: block;
+    margin: auto;
+    width: 300px;
+    border-radius: 50px;
+}
